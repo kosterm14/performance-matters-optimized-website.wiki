@@ -1,6 +1,6 @@
-* [Feedback Opdrachtgever](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Testen#feedback-opdrachtgever-1105)
-* [Kampvuursessie](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Testen#kampvuursessie-1205)
-* Whatsapp
+* [Feedback Opdrachtgever](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Testen#feedback-opdrachtgever-1105)
+* [Kampvuursessie](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Testen#kampvuursessie-1205)
+* [Whatsapp](https://github.com/kosterm14/performance-matters-optimized-website/wiki/Testen#whatsapp)
 
 ## Feedback Opdrachtgever (11/05)
 We hadden vandaag ons werk laten zien aan de opdrachtgever. We kregen hiervan feedback die ik genoteerd heb. Ook heeft de opdrachtgever ons daarnaast nog feedback gestuurd.
