@@ -1,5 +1,6 @@
 * [Feedback Opdrachtgever](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Testen#feedback-opdrachtgever-1105)
 * [Kampvuursessie](https://github.com/Trisjan/performance-matters-optimized-website/wiki/Testen#kampvuursessie-1205)
+* Whatsapp
 
 ## Feedback Opdrachtgever (11/05)
 We hadden vandaag ons werk laten zien aan de opdrachtgever. We kregen hiervan feedback die ik genoteerd heb. Ook heeft de opdrachtgever ons daarnaast nog feedback gestuurd.
@@ -83,3 +84,5 @@ We gaven elkaar (en onszelf) daarna tips en tops
 * Aan Eliza: Goed in vormgeving vanwege vooropleiding. Goed in figma.
 * Aan Marco: Levert goed werk af. Gedisciplineerd.
 * Aan Trisjan: Last minute fixes. Github.
+
+## Whatsapp
