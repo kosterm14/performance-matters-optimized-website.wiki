@@ -86,3 +86,8 @@ We gaven elkaar (en onszelf) daarna tips en tops
 * Aan Trisjan: Last minute fixes. Github.
 
 ## Whatsapp
+Hier zijn een paar screenshots van het whatsapp gesprek
+
+![image](https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/e5e1e2f9-2d75-40c4-add9-a56b1310879c)
+![image](https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/2cc8a4bd-cbbc-4fe2-b625-fb054d2a634d)
+![image](https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/3e2c9ff0-100d-4170-991b-6f01ddc40c82)
