@@ -89,10 +89,10 @@ We gaven elkaar (en onszelf) daarna tips en tops
 Hier zijn een paar screenshots van het whatsapp gesprek
 
 ### Kampvuursessie
-<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/e5e1e2f9-2d75-40c4-add9-a56b1310879c" width= 50%>
-<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/2cc8a4bd-cbbc-4fe2-b625-fb054d2a634d" width= 50%>
-<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/3e2c9ff0-100d-4170-991b-6f01ddc40c82" width= 50%>
+<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/e5e1e2f9-2d75-40c4-add9-a56b1310879c" width= 75%>
+<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/2cc8a4bd-cbbc-4fe2-b625-fb054d2a634d" width= 75%>
+<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/3e2c9ff0-100d-4170-991b-6f01ddc40c82" width= 75%>
 
 ### Naar school komen
-<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/a801f150-d5e8-4b00-a650-b8df61a43940" width= 50%>
-<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/0d425b5e-ac06-414c-9737-7f843580172e" width= 50%>
+<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/a801f150-d5e8-4b00-a650-b8df61a43940" width= 75%>
+<img src= "https://github.com/kosterm14/performance-matters-optimized-website/assets/61830362/0d425b5e-ac06-414c-9737-7f843580172e" width= 75%>
